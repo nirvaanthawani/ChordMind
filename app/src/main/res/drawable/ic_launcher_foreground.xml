@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ChordMind icon: an amber guitar pick with a music note, kept inside the 66dp safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Guitar pick -->
+    <path
+        android:fillColor="#F2A93B"
+        android:pathData="M54,30C68,30 78,36 78,46C78,60 64,75 54,80C44,75 30,60 30,46C30,36 40,30 54,30Z" />
+    <!-- Music note: head, stem and flag -->
+    <path
+        android:fillColor="#14120F"
+        android:pathData="M45,60a6,5 0,1 0,12 0a6,5 0,1 0,-12 0Z" />
+    <path
+        android:fillColor="#14120F"
+        android:pathData="M54,38h3v22h-3Z" />
+    <path
+        android:fillColor="#14120F"
+        android:pathData="M57,38L65,41L65,46L57,43Z" />
+</vector>

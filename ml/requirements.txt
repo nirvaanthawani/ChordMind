@@ -1,0 +1,2 @@
+# Python packages for training ChordMind's chord model (Python 3.12; TensorFlow doesn't support 3.14 yet).
+tensorflow==2.21.0
