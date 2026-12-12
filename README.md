@@ -9,6 +9,14 @@
   <img src="https://img.shields.io/badge/Android-offline-3DDC84?logo=android&logoColor=white" alt="Android">
 </p>
 
+<p align="center">
+  <img src="docs/song-light.jpg" width="200" alt="Chords for a song">
+  <img src="docs/song-dark.jpg" width="200" alt="Playing along in dark mode">
+  <img src="docs/capo.jpg" width="200" alt="Capo advisor">
+  <img src="docs/library.jpg" width="200" alt="Song library">
+</p>
+<p align="center"><sub>Chords with finger diagrams · playing along in dark mode · the capo advisor · your song library</sub></p>
+
 An Android app I built for my own guitar practice (10/2026 to 12/2026). It runs entirely on the phone: no internet, no accounts.
 
 ---
